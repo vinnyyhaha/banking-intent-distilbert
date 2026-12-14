@@ -1,0 +1,10 @@
+{
+  "test_messages": 3080,
+  "baseline_accuracy": 0.9088,
+  "distilbert_accuracy": 0.9231,
+  "both_right": 2713,
+  "both_wrong": 151,
+  "only_distilbert_right": 130,
+  "only_baseline_right": 86,
+  "mcnemar_exact_p_value": 0.00334
+}

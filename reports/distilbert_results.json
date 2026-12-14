@@ -1,0 +1,201 @@
+{
+  "model": "distilbert-base-uncased fine-tuned",
+  "device": "mps",
+  "train_minutes": 7.0,
+  "best_epoch_val_macro_f1": 0.922,
+  "test": {
+    "accuracy": 0.9231,
+    "macro_f1": 0.923
+  },
+  "ms_per_message_mps": 10.1,
+  "confidence_handoff": [
+    {
+      "threshold": 0.5,
+      "automated_share": 0.9688,
+      "accuracy_on_automated": 0.9397
+    },
+    {
+      "threshold": 0.7,
+      "automated_share": 0.9289,
+      "accuracy_on_automated": 0.9563
+    },
+    {
+      "threshold": 0.9,
+      "automated_share": 0.8542,
+      "accuracy_on_automated": 0.9772
+    }
+  ],
+  "worst_classes": [
+    {
+      "intent": "pending_transfer",
+      "f1": 0.795,
+      "support": 40
+    },
+    {
+      "intent": "topping_up_by_card",
+      "f1": 0.805,
+      "support": 40
+    },
+    {
+      "intent": "balance_not_updated_after_bank_transfer",
+      "f1": 0.831,
+      "support": 40
+    },
+    {
+      "intent": "transfer_timing",
+      "f1": 0.84,
+      "support": 40
+    },
+    {
+      "intent": "declined_transfer",
+      "f1": 0.841,
+      "support": 40
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "why_verify_identity",
+      "predicted": "verify_my_identity",
+      "count": 8
+    },
+    {
+      "true": "card_arrival",
+      "predicted": "card_delivery_estimate",
+      "count": 4
+    },
+    {
+      "true": "card_delivery_estimate",
+      "predicted": "card_arrival",
+      "count": 4
+    },
+    {
+      "true": "declined_transfer",
+      "predicted": "declined_card_payment",
+      "count": 4
+    },
+    {
+      "true": "balance_not_updated_after_bank_transfer",
+      "predicted": "transfer_timing",
+      "count": 4
+    },
+    {
+      "true": "fiat_currency_support",
+      "predicted": "exchange_via_app",
+      "count": 3
+    },
+    {
+      "true": "wrong_amount_of_cash_received",
+      "predicted": "declined_cash_withdrawal",
+      "count": 3
+    },
+    {
+      "true": "declined_transfer",
+      "predicted": "failed_transfer",
+      "count": 3
+    }
+  ],
+  "history": [
+    {
+      "loss": 3.3096,
+      "grad_norm": 7.808,
+      "learning_rate": 0.0,
+      "epoch": 1.0,
+      "step": 282
+    },
+    {
+      "eval_loss": 1.4951,
+      "eval_accuracy": 0.7493,
+      "eval_macro_f1": 0.6871,
+      "eval_runtime": 2.1354,
+      "eval_samples_per_second": 468.757,
+      "eval_steps_per_second": 3.746,
+      "epoch": 1.0,
+      "step": 282
+    },
+    {
+      "loss": 0.8872,
+      "grad_norm": 4.4319,
+      "learning_rate": 0.0,
+      "epoch": 2.0,
+      "step": 564
+    },
+    {
+      "eval_loss": 0.5065,
+      "eval_accuracy": 0.8841,
+      "eval_macro_f1": 0.8829,
+      "eval_runtime": 1.9963,
+      "eval_samples_per_second": 501.421,
+      "eval_steps_per_second": 4.007,
+      "epoch": 2.0,
+      "step": 564
+    },
+    {
+      "loss": 0.327,
+      "grad_norm": 1.0065,
+      "learning_rate": 0.0,
+      "epoch": 3.0,
+      "step": 846
+    },
+    {
+      "eval_loss": 0.3553,
+      "eval_accuracy": 0.9091,
+      "eval_macro_f1": 0.9147,
+      "eval_runtime": 2.4335,
+      "eval_samples_per_second": 411.338,
+      "eval_steps_per_second": 3.287,
+      "epoch": 3.0,
+      "step": 846
+    },
+    {
+      "loss": 0.1596,
+      "grad_norm": 1.5763,
+      "learning_rate": 0.0,
+      "epoch": 4.0,
+      "step": 1128
+    },
+    {
+      "eval_loss": 0.3529,
+      "eval_accuracy": 0.9041,
+      "eval_macro_f1": 0.9075,
+      "eval_runtime": 2.626,
+      "eval_samples_per_second": 381.192,
+      "eval_steps_per_second": 3.046,
+      "epoch": 4.0,
+      "step": 1128
+    },
+    {
+      "loss": 0.0858,
+      "grad_norm": 4.5205,
+      "learning_rate": 0.0,
+      "epoch": 5.0,
+      "step": 1410
+    },
+    {
+      "eval_loss": 0.3342,
+      "eval_accuracy": 0.9181,
+      "eval_macro_f1": 0.922,
+      "eval_runtime": 2.6941,
+      "eval_samples_per_second": 371.551,
+      "eval_steps_per_second": 2.969,
+      "epoch": 5.0,
+      "step": 1410
+    },
+    {
+      "loss": 0.0513,
+      "grad_norm": 0.7809,
+      "learning_rate": 0.0,
+      "epoch": 6.0,
+      "step": 1692
+    },
+    {
+      "eval_loss": 0.3329,
+      "eval_accuracy": 0.9101,
+      "eval_macro_f1": 0.9136,
+      "eval_runtime": 2.6409,
+      "eval_samples_per_second": 379.031,
+      "eval_steps_per_second": 3.029,
+      "epoch": 6.0,
+      "step": 1692
+    }
+  ]
+}

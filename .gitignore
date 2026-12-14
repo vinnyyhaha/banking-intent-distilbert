@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Model weights (~255 MB) are too large for git: rebuild with `python -m src.intent.train`
+models/
+checkpoints/
+.gradio/
+# Training log contains local file paths
+reports/train_log.txt

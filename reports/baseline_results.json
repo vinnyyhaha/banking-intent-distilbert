@@ -1,0 +1,81 @@
+{
+  "model": "TF-IDF (word 1-2 + char 2-5 grams) + logistic regression",
+  "validation": {
+    "accuracy": 0.9201,
+    "macro_f1": 0.9213
+  },
+  "test": {
+    "accuracy": 0.9088,
+    "macro_f1": 0.909
+  },
+  "ms_per_message_cpu": 0.406,
+  "worst_classes": [
+    {
+      "intent": "balance_not_updated_after_bank_transfer",
+      "f1": 0.738,
+      "support": 40
+    },
+    {
+      "intent": "top_up_failed",
+      "f1": 0.75,
+      "support": 40
+    },
+    {
+      "intent": "pending_transfer",
+      "f1": 0.795,
+      "support": 40
+    },
+    {
+      "intent": "card_not_working",
+      "f1": 0.804,
+      "support": 40
+    },
+    {
+      "intent": "top_up_reverted",
+      "f1": 0.835,
+      "support": 40
+    }
+  ],
+  "top_confusions": [
+    {
+      "true": "top_up_failed",
+      "predicted": "top_up_reverted",
+      "count": 5
+    },
+    {
+      "true": "balance_not_updated_after_bank_transfer",
+      "predicted": "transfer_not_received_by_recipient",
+      "count": 5
+    },
+    {
+      "true": "pending_top_up",
+      "predicted": "top_up_failed",
+      "count": 4
+    },
+    {
+      "true": "virtual_card_not_working",
+      "predicted": "get_disposable_virtual_card",
+      "count": 4
+    },
+    {
+      "true": "verify_my_identity",
+      "predicted": "why_verify_identity",
+      "count": 4
+    },
+    {
+      "true": "card_arrival",
+      "predicted": "card_delivery_estimate",
+      "count": 3
+    },
+    {
+      "true": "card_payment_wrong_exchange_rate",
+      "predicted": "wrong_exchange_rate_for_cash_withdrawal",
+      "count": 3
+    },
+    {
+      "true": "fiat_currency_support",
+      "predicted": "exchange_via_app",
+      "count": 3
+    }
+  ]
+}
